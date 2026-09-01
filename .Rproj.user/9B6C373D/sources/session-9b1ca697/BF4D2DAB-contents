@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nolan Just | Marketing &amp; Business Analytics</title>
+<style>
+:root { --ink: #1f1a17; --paper: #fdfbf7; --accent: #c3142d; --tan: #e8e0d2; --muted: #6b6156; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font: 17px/1.6 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+main { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+header { border-bottom: 3px solid var(--accent); padding-bottom: 1.5rem; }
+h1 { font-size: 2.2rem; margin: 0; line-height: 1.2; }
+.lede { font-size: 1.25rem; color: var(--muted); margin: 0.25rem 0 0; }
+h2 { font-size: 1.35rem; margin: 2.2rem 0 0.6rem; border-bottom: 1px solid var(--tan); padding-bottom: 0.3rem; }
+h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
+.hero { display: flex; gap: 1.5rem; align-items: center; flex-wrap: wrap; }
+.hero img { width: 9rem; height: 9rem; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent); }
+.figure { margin: 1rem 0; } .figure img { max-width: 100%; height: auto; border: 1px solid var(--tan); }
+.meta { color: var(--muted); font-size: 0.95rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; list-style: none; }
+.chips li { background: var(--tan); border-radius: 999px; padding: 0.15rem 0.7rem; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+<header class="hero">
+<img src="assets/photo.jpg" alt="Photo of Nolan Just">
+<div>
+<h1>Nolan Just | Marketing &amp; Business Analytics</h1>
+<p class="lede">Marketing and Business Analytics Student at Miami University preparing for a career in sales.</p>
+<p class="meta"><a href="mailto:justnm@miamioh.edu">justnm@miamioh.edu</a> &middot; <a href="https://nolanjust1.github.io/nolanportfolio/">GitHub</a> &middot; <a href="https://www.linkedin.com/in/nolanjust">LinkedIn</a></p>
+<p class="meta">
+<a href="https://www.linkedin.com/in/nolanjust/" rel="noopener">LinkedIn</a>
+</p>
+</div>
+</header>
+<section>
+<h2>About</h2>
+<p>I am Nolan Just, a Miami University student studying Marketing and Business Analytics. I combine sales, customer relationship work, and data analysis through roles in logistics, retail sales, marketing, consulting, and baseball operations.</p>
+</section>
+<section>
+<h2>Skills</h2>
+<h3>Data &amp; Analysis</h3>
+<ul class="chips">
+<li>SQL</li>
+<li>Python</li>
+<li>R</li>
+<li>Data Analysis</li>
+<li>Data Visualization</li>
+</ul>
+<h3>Sales &amp; Relationships</h3>
+<ul class="chips">
+<li>Account Management</li>
+<li>Cold Calling</li>
+<li>Prospecting</li>
+<li>Negotiation</li>
+<li>Relationship Management</li>
+<li>CRM Software</li>
+</ul>
+<h3>Business &amp; Marketing</h3>
+<ul class="chips">
+<li>Marketing</li>
+<li>Business Analytics</li>
+<li>Customer Needs Analysis</li>
+<li>Market Segmentation</li>
+</ul>
+<h3>Operations &amp; Reporting</h3>
+<ul class="chips">
+<li>Microsoft Office</li>
+<li>Spreadsheet Management</li>
+<li>Data Tracking</li>
+<li>Video Analysis</li>
+<li>Scouting Reports</li>
+</ul>
+</section>
+<section>
+<h2>Projects</h2>
+<article>
+<h3>FYIC Client Challenge Final Presentation</h3>
+<p>I created this final presentation for the FYIC Client Challenge. It documents my work in a client-challenge format and shows how I communicated the project through a structured presentation. I used my knowledge and skills of SQL to help streamline my presentation.</p>
+<ul class="chips">
+<li>Presentation Development</li>
+<li>Client Communication</li>
+</ul>
+<p class="meta">
+<a href="https://github.com/nolanjust1/nolanportfolio/tree/main/projects/project-1" rel="noopener">Files</a>
+</p>
+</article>
+</section>
+<section>
+<h2>Coursework</h2>
+<ul>
+<li>
+<strong>ISA 345 - Database Systems and Data Warehousing</strong>: I use this course to support my SQL work and my interest in organizing data for business decisions.</li>
+<li>
+<strong>ISA 401 - Business Intelligence and Data Visualization</strong>: I chose this course because it supports the data analysis and visualization work I do with R.</li>
+<li>
+<strong>ISA 391 - Applied Regression Analysis in Business</strong>: I use regression analysis to strengthen my ability to evaluate relationships in business data.</li>
+<li>
+<strong>ISA 225 - Principles of Business Analytics</strong>: This course supports the business analytics perspective I bring to marketing, sales, and consulting work.</li>
+<li>
+<strong>ISA 381 - Concepts in Business Programming</strong>: This course helps build the programming foundation behind my Python and SQL skills.</li>
+<li>
+<strong>ISA 235 - Information Technology and the Intelligent Enterprise</strong>: I use this course to connect information technology with how businesses operate and make decisions.</li>
+<li>
+<strong>ISA 125 - Introduction to Business Statistics</strong>: This course provides the statistics foundation for interpreting data in my analytics work.</li>
+</ul>
+</section>
+<section>
+<h2>Experience</h2>
+<article>
+<h3>Sales Intern, BBI Logistics</h3>
+<p class="meta">May 2026 – Present</p>
+<ul>
+<li>Manage customer relationships while contributing to a four-person sales team generating $60,000 in monthly revenue at an 18% gross margin.</li>
+<li>Develop B2B freight sales experience through weekly training in prospecting, cold calling, negotiation, and relationship management while using BBI&#39;s CRM to manage accounts and sales activity. I finished as a top intern in the BBI Elite Sales Competition. Setting a program record earning 2 customers.</li>
+</ul>
+</article>
+<article>
+<h3>Sales Associate, Litehouse Pools and Spas</h3>
+<p class="meta">June 2023 – Present</p>
+<ul>
+<li>Advise 50+ customers on high-ticket patio furniture, spa, and pool products through product recommendations.</li>
+<li>Understand customer needs and provide tailored solutions using sales and interpersonal skills.</li>
+</ul>
+</article>
+<article>
+<h3>Marketing Intern, BioSport Athletics</h3>
+<p class="meta">May 2025 – August 2025</p>
+<ul>
+<li>Worked with local coaches to introduce new team product offerings and build community partnerships.</li>
+<li>Managed software for marketing materials and program spreadsheets to streamline daily operations.</li>
+</ul>
+</article>
+<article>
+<h3>Executive Recruitment Chair Board Member, Oxford Consulting Group, Miami University Farmer School of Business</h3>
+<p class="meta">August 2024 – Present</p>
+<ul>
+<li>Doubled the organization&#39;s membership and attendance by implementing recruitment strategies and adding clients.</li>
+<li>Spearheaded the Fridge &amp; Pantry consulting project, which increased revenue by 51% and customer volume by 47%.</li>
+</ul>
+</article>
+<article>
+<h3>Active Member, Miami Healthcare Sales Organization</h3>
+<p class="meta">August 2025 – Present</p>
+<ul>
+<li>Engage with healthcare and pharmaceutical professionals during panels and workshops by asking strategic questions.</li>
+<li>Network with industry leaders to examine healthcare sales and market opportunities.</li>
+</ul>
+</article>
+<article>
+<h3>Student Manager, Miami University Varsity Baseball</h3>
+<p class="meta">August 2025 – Present</p>
+<ul>
+<li>Develop scouting reports on opposing hitters using performance data and video analysis to assist coaches.</li>
+<li>Support the coaching staff with practice setup, data tracking, and player development.</li>
+</ul>
+</article>
+</section>
+<section>
+<h2>Education</h2>
+<p>
+<strong>Miami University, Farmer School of Business</strong>, Bachelor of Science in Marketing and Business Analytics <span class="meta">Expected May 2027</span>
+</p>
+<p>
+<strong>PennWest Clarion University</strong>, Student Athlete, Baseball <span class="meta">August 2023 – May 2024</span>
+</p>
+</section>
+</main>
+</body>
+</html>
