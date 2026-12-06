@@ -1,0 +1,116 @@
+# Module 1: Introduction to R
+## Script #1
+
+################################################################################
+## Assignment Operator
+################################################################################
+
+## You can use =, <- or -> to assign values to variables
+## e.g
+x = 5
+y <- 10
+15 -> z
+
+################################################################################
+## R is case-sensitive
+################################################################################
+
+## e.g.
+Course = "ISA391"
+course = "Regression"
+
+################################################################################
+## Basic Operations
+################################################################################
+
+## addition +
+## subtraction -
+## multiplication *
+## division /
+## exponentiation ^
+x1 = 10
+x2 = 2
+#-------------
+x1 + x2
+#-------------
+x1/x2
+#-------------
+x1^2
+x2^2
+
+################################################################################
+## Functions
+################################################################################
+
+## a function is a block of code that is used to perform a single, related action. 
+
+## let's create a vector of salaries
+sal = c(64, 70, 55, 80)
+
+## use the mean function to get the average
+mean(sal)
+
+## use the sd function to get the std deviation 
+sd(sal)
+
+## the print function shows the values of a var on screen
+print(sal)
+
+## Exercise: Get the numerical summary of sal using the summary function
+## write code below:
+
+
+################################################################################
+## Data Types
+################################################################################
+
+## numeric
+x = 5
+class(x)
+
+## string/character
+greeting = "hello"
+class(greeting)
+
+## logical/boolean
+status = TRUE
+class(status)
+
+################################################################################
+## Data Structures
+################################################################################
+
+## Vectors (lists)
+x = c(3.2, 4.0, 3.6, 3.8, 2.8, 3.1, 4.0, 3.9)
+
+## Indexing
+x[1] #shows the first element
+x[4] #shows the fourth element
+x[1:3] #shows from element 1 to element 3 (including)
+
+## Removing elements
+x[-3] #shows everything except element 3
+
+################################################################################
+## Matrices
+################################################################################
+
+A = matrix(c(-2,5,6,5,2,7), nrow = 2, ncol = 3, byrow = TRUE)
+
+## Exercise: Input the matrix shown in SLIDE:
+
+
+A = matrix(c(-2,5,6,5,2,7), nrow = 2, ncol = 3, byrow = TRUE)
+A[1,1] #shows element in 1st row, 1st column
+A[2,3] #shows element in 2nd row, 3rd column
+A[1:2, 1:2] #shows first two rows, first two columns
+
+
+################################################################################
+## Dataframes
+################################################################################
+
+df1 = data.frame(sal = c(56, 64, 67, 70),
+                 exp = c(1,2,3,4),
+                 class = c("FR", "SO", "JR", "SR"))
+df1
